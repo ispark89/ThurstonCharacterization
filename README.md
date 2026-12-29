@@ -31,3 +31,12 @@ To compile all 1,217 library modules, including modules outside the five root im
 ```powershell
 lake build TeichmullerSpace DouadyHubbard Foundations CyclicCover Schoenflies +Foundations.Quasiconformal.Principal.PrincipalModulus +Foundations.Quasiconformal.Principal.RingCompatibility +Foundations.TeichmullerSpaces.Gardiner.CellularRelativeLimit +Foundations.TeichmullerSpaces.Gardiner.SkeletonRelativeLimit +Foundations.SurfaceTopology.Disk.AnnularControl +Foundations.TeichmullerSpaces.Gardiner +Foundations.SurfaceTopology.Disk.VertexCorrection +Foundations.Quasiconformal.Principal.SmoothStrip +Foundations.Quasiconformal.AhlforsBers +Foundations.TeichmullerSpaces.Gardiner.RayWeakEquation
 ```
+
+## License
+
+Copyright (c) 2026 Insung Park.
+
+This project is licensed under the [Apache License 2.0](LICENSE).
+The [Schoenflies](Schoenflies/) sources retain their original copyright
+notices (2026, Álvaro Begué) and are also distributed under the
+[Apache License 2.0](Schoenflies/LICENSE).

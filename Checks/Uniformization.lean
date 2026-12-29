@@ -1,3 +1,9 @@
+/-
+Copyright (c) 2026 Insung Park. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Insung Park
+-/
+
 import Foundations.RiemannSurfaces.Uniformization
 #print axioms Surface.Epstein.Reglue.all_comm
 #print axioms Surface.Epstein.Cut.genus_one_comm
