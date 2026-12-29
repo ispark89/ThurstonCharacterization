@@ -1,0 +1,23 @@
+name = "ThurstonCharacterization"
+version = "0.96.0"
+defaultTargets = ["TeichmullerSpace", "DouadyHubbard", "Foundations"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "TeichmullerSpace"
+
+[[lean_lib]]
+name = "DouadyHubbard"
+
+[[lean_lib]]
+name = "Schoenflies"
+
+[[lean_lib]]
+name = "Foundations"
+
+[[lean_lib]]
+name = "CyclicCover"

@@ -1,0 +1,9 @@
+﻿
+.lake/
+*.olean
+*.ilean
+*.olean.private
+*.olean.server
+*.trace
+build-log.txt
+*.log

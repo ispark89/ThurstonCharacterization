@@ -1,0 +1,6 @@
+module
+public import Foundations.SurfaceTopology.Bigon.LocalBigon
+public import Foundations.SurfaceTopology.Bigon.BigonCells
+public import Foundations.SurfaceTopology.Bigon.BigonCriterion
+public import Foundations.SurfaceTopology.Bigon.EmptyBigon
+public import Foundations.SurfaceTopology.Bigon.SurfaceBaerReduction

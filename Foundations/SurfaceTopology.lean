@@ -1,0 +1,5 @@
+module
+public import Foundations.SurfaceTopology.LocalIsotopy
+public import Foundations.SurfaceTopology.SphereTopology
+public import Foundations.SurfaceTopology.CoveringCurves
+public import Foundations.SurfaceTopology.Epstein
